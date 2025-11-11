@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crabby Server Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        h1 {
+            color: #ff6347;
+        }
+        .crab {
+            font-size: 100px;
+            text-align: center;
+        }
+        .links {
+            margin-top: 30px;
+        }
+        a {
+            display: block;
+            margin: 15px 0;
+            padding: 15px;
+            background-color: #ff6347;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+        }
+        a:hover {
+            background-color: #ff4500;
+        }
+        button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="crab">🦀</div>
+    <h1>Welcome to Crabby Server!</h1>
+    <p>This is a simple web server written in Rust.</p>
+    
+    <div class="links">
+        <h2>Explore our pages:</h2>
+        <a href="/page1?message=Hello%20from%20Link%201!">Go to Page 1</a>
+        <a href="/page2?message=Greetings%20from%20Link%202!">Go to Page 2</a>
+    </div>
+
+    <h2>Interactive Feature:</h2>
+    <button id="btn">Click Me!</button>
+
+    <script>
+        document.getElementById("btn").onclick = function() {
+            alert("Hello from JavaScript! 🦀 You clicked the button!");
+        };
+    </script>
+</body>
+</html>
